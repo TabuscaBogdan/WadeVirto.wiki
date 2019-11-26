@@ -12,7 +12,7 @@ This humble wiki's aim is to give an overview of the project, record the history
 * Managing Playlists
 
 ### Developer's Corner
-* [Application's Architecture](https://www.draw.io/#G1YjSP-qYf1QDXWzxuGe7BkVnQmgmAhogv)
+* [Application's Architecture](https://github.com/TabuscaBogdan/WadeVirto/wiki/Application's-Architecture)
 * Web-server & Front End
 * Processing Server
 * Database
