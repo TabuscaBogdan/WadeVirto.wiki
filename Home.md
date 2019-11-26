@@ -7,6 +7,7 @@ This humble wiki's aim is to give an overview of the project, record the history
 
 ## Wiki Map of Useful Pages and Documents
 ### User's Guide
+* Site Overview
 * Account Creation/Authentication
 * Searching for Songs
 * Managing Playlists
