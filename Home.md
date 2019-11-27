@@ -14,6 +14,7 @@ This humble wiki's aim is to give an overview of the project, record the history
 
 ### Developer's Corner
 * [Application's Architecture](https://github.com/TabuscaBogdan/WadeVirto/wiki/Application's-Architecture)
+* [OpenAPI Specification File](https://github.com/TabuscaBogdan/WadeVirto/edit/VirtoServer/VirtoServer/OpenAPISpec/OpenApiSpecificationVirto.json)
 * Web-server & Front End
 * Processing Server
 * Database
