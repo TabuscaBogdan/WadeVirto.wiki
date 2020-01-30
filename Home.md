@@ -17,6 +17,6 @@ This humble wiki's aim is to give an overview of the project, record the history
 * [OpenAPI Specification File](https://github.com/TabuscaBogdan/WadeVirto/edit/VirtoServer/VirtoServer/OpenAPISpec/OpenApiSpecificationVirto.json)
 * Web-server & Front End
 * [Processing Server](https://github.com/TabuscaBogdan/WadeVirto/wiki/Processing-Server)
-* Database
+* [Databse](https://github.com/TabuscaBogdan/WadeVirto/wiki/Virto-Database)
 * [ScholarityPage](https://github.com/TabuscaBogdan/WadeVirto/blob/VirtoServer/WebServer/wwwroot/ScholarityVirto.html)
 * [SPARQL Endpoints](https://github.com/TabuscaBogdan/WadeVirto/wiki/SPARQL-Endpoints)
