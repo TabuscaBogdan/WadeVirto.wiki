@@ -1,0 +1,4 @@
+# The Database
+At the moment the Virto Application uses the realtime database provided by [Firebase](https://firebase.google.com/) which is used to store user information, such as their credentials and, most importantly the lists they have made. Those lists keep their user given names and contain an array with all the songs saved in that list.
+
+## An example of a firebase record list
