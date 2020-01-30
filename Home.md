@@ -18,4 +18,4 @@ This humble wiki's aim is to give an overview of the project, record the history
 * Web-server & Front End
 * Processing Server
 * Database
-* SPARQL Endpoints
+* [SPARQL Endpoints](https://github.com/TabuscaBogdan/WadeVirto/wiki/Home/)
