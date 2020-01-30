@@ -18,4 +18,5 @@ This humble wiki's aim is to give an overview of the project, record the history
 * Web-server & Front End
 * Processing Server
 * Database
+* [ScholarityPage](https://github.com/TabuscaBogdan/WadeVirto/blob/VirtoServer/WebServer/wwwroot/ScholarityVirto.html)
 * [SPARQL Endpoints](https://github.com/TabuscaBogdan/WadeVirto/wiki/SPARQL-Endpoints)
